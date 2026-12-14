@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 110" width="100%" height="110">
+  <defs>
+    <linearGradient id="ftrGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16a34a"/>
+      <stop offset="50%" stop-color="#0b2918"/>
+      <stop offset="100%" stop-color="#050d08"/>
+    </linearGradient>
+    <pattern id="fgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#22c55e" stroke-width="0.5" stroke-opacity="0.12"/>
+    </pattern>
+  </defs>
+  <path d="M 0,28 Q 225,62 450,24 Q 675,-12 900,30 L 900,110 L 0,110 Z" fill="url(#ftrGrad)"/>
+  <path d="M 0,28 Q 225,62 450,24 Q 675,-12 900,30 L 900,110 L 0,110 Z" fill="url(#fgrid)"/>
+  <path d="M 0,28 Q 225,62 450,24 Q 675,-12 900,30" fill="none" stroke="#4ade80" stroke-width="1.5" stroke-opacity="0.5"/>
+  <text x="450" y="78" text-anchor="middle" fill="#4ade80" font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" letter-spacing="3">DEFEND THE PERIMETER</text>
+</svg>

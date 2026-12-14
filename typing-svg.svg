@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 44" width="760" height="44">
+  <style>
+    .line {
+      font-family: Consolas, 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 15px;
+      font-weight: 700;
+      fill: #4ade80;
+      opacity: 0;
+    }
+    .l1 { animation: cycle 16s infinite 0s; }
+    .l2 { animation: cycle 16s infinite 4s; }
+    .l3 { animation: cycle 16s infinite 8s; }
+    .l4 { animation: cycle 16s infinite 12s; }
+    @keyframes cycle {
+      0%   { opacity: 0; }
+      4%   { opacity: 1; }
+      22%  { opacity: 1; }
+      25%  { opacity: 0; }
+      100% { opacity: 0; }
+    }
+  </style>
+  <rect x="1" y="2" width="758" height="40" rx="8" fill="#06140c" stroke="#16a34a" stroke-width="1" stroke-opacity="0.6"/>
+  <text x="380" y="27" text-anchor="middle" class="line l1">ibu-cyx0@soc-hq:~$ whoami → L1 SOC Analyst | Blue Team Defender</text>
+  <text x="380" y="27" text-anchor="middle" class="line l2">ibu-cyx0@soc-hq:~$ cat siem.conf → Splunk • Wazuh • Microsoft Sentinel</text>
+  <text x="380" y="27" text-anchor="middle" class="line l3">ibu-cyx0@soc-hq:~$ ./status.sh → TryHackMe Global Top 1% • Wazuh Ambassador</text>
+  <text x="380" y="27" text-anchor="middle" class="line l4">ibu-cyx0@soc-hq:~$ echo $MISSION → Detect Fast. Triage Smart. Contain First.</text>
+</svg>

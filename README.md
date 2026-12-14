@@ -1,28 +1,22 @@
 <div align="center">
 
-<!-- ANIMATED CYBER HEADER BANNER -->
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050d08,50:0b2918,100:16a34a&height=190&section=header&text=MOHAMED%20IBRAHIM%20H&fontSize=44&fontColor=4ade80&fontAlignY=38&desc=SOC%20Analyst%20%E2%80%A2%20Threat%20Detection%20%E2%80%A2%20Blue%20Team%20Operations&descAlignY=60&descSize=16&descColor=bbf7d0&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving&color=0:050d08,50:0b2918,100:16a34a&height=190&section=header&text=MOHAMED%20IBRAHIM%20H&fontSize=44&fontColor=4ade80&fontAlignY=38&desc=SOC%20Analyst%20%E2%80%A2%20Threat%20Detection%20%E2%80%A2%20Blue%20Team%20Operations&descAlignY=60&descSize=16&descColor=bbf7d0&animation=fadeIn)" width="100%" alt="Mohamed Ibrahim H Header Banner" />
+<!-- LOCAL ANIMATED CYBER HEADER BANNER -->
+<img src="./header-banner.svg" width="100%" alt="Mohamed Ibrahim H Header Banner" />
 
-<!-- ANIMATED TERMINAL TYPING SVG -->
-<a href="[https://ibrahim-cybrx.is-a.dev/](https://ibrahim-cybrx.is-a.dev/)">
-<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=4ADE80&center=true&vCenter=true&width=760&height=42&lines=ibu-cyx0%40soc-hq%3A](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=4ADE80&center=true&vCenter=true&width=760&height=42&lines=ibu-cyx0%40soc-hq%3A)\~%24+whoami+%E2%86%92+L1+SOC+Analyst+%7C+Blue+Team+Defender;ibu-cyx0%40soc-hq%3A\~%24+cat+siem.conf+%E2%86%92+Splunk+%E2%80%A2+Wazuh+%E2%80%A2+Microsoft+Sentinel;ibu-cyx0%40soc-hq%3A\~%24+.%2Fstatus.sh+%E2%86%92+TryHackMe+Global+Top+1%25+%E2%80%A2+Wazuh+Ambassador;ibu-cyx0%40soc-hq%3A\~%24+echo+%24MISSION+%E2%86%92+Detect+Fast.+Triage+Smart.+Contain+First." alt="Typing SVG" />
+<!-- LOCAL ANIMATED TERMINAL TYPING SVG -->
+<a href="https://ibrahim-cybrx.is-a.dev/">
+<img src="./typing-svg.svg" alt="Typing SVG" />
 </a>
-
-<!-- QUICK ACTION HUD LINKS -->
-
-
-
-
 
 </div>
 
 <!-- OPERATOR TELEMETRY & HEATMAP -->
 <div align="center">
 
-<h3><code>ibu-cyx0@soc-hq \~ \$ ./contributions.sh</code></h3>
+<h3><code>ibu-cyx0@soc-hq ~ $ ./contributions.sh</code></h3>
 <img src="./contrib-heatmap.svg" width="860" alt="IBRAHIM Contribution Heatmap" />
 
-<h3><code>ibu-cyx0@soc-hq \~ \$ whoami --telemetry</code></h3>
+<h3><code>ibu-cyx0@soc-hq ~ $ whoami --telemetry</code></h3>
 <table>
 <tr>
 <td valign="top"><img src="./ascii-portrait.svg" width="370" alt="Operator Portrait" /></td>
@@ -30,11 +24,9 @@
 </tr>
 </table>
 
-<img src="[https://github-readme-streak-stats.herokuapp.com/?user=ibu-cyx0&theme=matrix&background=07140d&border=16a34a&stroke=16a34a&ring=4ade80&fire=4ade80&currStreakNum=e2e8f0&sideNums=e2e8f0&currStreakLabel=4ade80&sideLabels=86efac&dates=94a3b8](https://github-readme-streak-stats.herokuapp.com/?user=ibu-cyx0&theme=matrix&background=07140d&border=16a34a&stroke=16a34a&ring=4ade80&fire=4ade80&currStreakNum=e2e8f0&sideNums=e2e8f0&currStreakLabel=4ade80&sideLabels=86efac&dates=94a3b8)" alt="GitHub Streak" height="155" />
-
 </div>
 
-<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:07140d,50:16a34a,100:07140d&height=2](https://capsule-render.vercel.app/api?type=rect&color=0:07140d,50:16a34a,100:07140d&height=2)" width="100%" alt="divider" />
+<img src="./divider.svg" width="100%" alt="divider" />
 
 ## `cat /etc/operator_dossier.txt`
 
@@ -45,7 +37,7 @@
 ║  ┌───────────────────────────────────┐  ┌─────────────────────────────────┐  ║
 ║  │ OPERATOR : Mohamed Ibrahim H      │  │ RANK   : TryHackMe · Top 1%     │  ║
 ║  │ ROLE     : SOC Analyst | Blue Team│  │ STATUS : Open to L1 SOC Roles   │  ║
-║  │ LOCATION : Tamil Nadu, India      │  │ DEGREE : B.E. Cyber Security    │  ║
+║  │ LOCATION : Chennai, India         │  │ DEGREE : B.E. Cyber Security    │  ║
 ║  │ FOCUS    : SIEM · CTI · IR · ZTA  │  │ PAPER  : IJARIIT Vol.11 (2025)  │  ║
 ║  └───────────────────────────────────┘  └─────────────────────────────────┘  ║
 ╠══════════════════════════════════════════════════════════════════════════════╣
@@ -65,7 +57,7 @@
 ╚══════════════════════════════════════════════════════════════════════════════╝
 ```
 
-<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:07140d,50:16a34a,100:07140d&height=2](https://capsule-render.vercel.app/api?type=rect&color=0:07140d,50:16a34a,100:07140d&height=2)" width="100%" alt="divider" />
+<img src="./divider.svg" width="100%" alt="divider" />
 
 ## `cat /etc/defensive_arsenal.conf`
 
@@ -106,7 +98,7 @@
 </tr>
 </table>
 
-<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:07140d,50:16a34a,100:07140d&height=2](https://capsule-render.vercel.app/api?type=rect&color=0:07140d,50:16a34a,100:07140d&height=2)" width="100%" alt="divider" />
+<img src="./divider.svg" width="100%" alt="divider" />
 
 ## `ls ~/projects/ --sort=impact`
 
@@ -162,7 +154,7 @@
 </tr>
 </table>
 
-<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:07140d,50:16a34a,100:07140d&height=2](https://capsule-render.vercel.app/api?type=rect&color=0:07140d,50:16a34a,100:07140d&height=2)" width="100%" alt="divider" />
+<img src="./divider.svg" width="100%" alt="divider" />
 
 ## `ls -la ~/certifications_and_research/`
 
@@ -206,7 +198,7 @@
 ╚═══════════════════════════════════════════════════════╝
 ```
 
-<!-- ANIMATED CYBER FOOTER BANNER -->
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:16a34a,50:0b2918,100:050d08&height=110&section=footer&text=DEFEND%20THE%20PERIMETER&fontSize=18&fontColor=4ade80&fontAlignY=68](https://capsule-render.vercel.app/api?type=waving&color=0:16a34a,50:0b2918,100:050d08&height=110&section=footer&text=DEFEND%20THE%20PERIMETER&fontSize=18&fontColor=4ade80&fontAlignY=68)" width="100%" alt="Footer Wave" />
+<!-- LOCAL ANIMATED CYBER FOOTER BANNER -->
+<img src="./footer-wave.svg" width="100%" alt="Footer Wave" />
 
 </div>

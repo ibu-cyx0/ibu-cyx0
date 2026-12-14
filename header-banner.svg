@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="100%" height="190">
+  <defs>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050d08"/>
+      <stop offset="55%" stop-color="#0b2918"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#22c55e" stroke-width="0.5" stroke-opacity="0.14"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <path d="M 0,0 L 900,0 L 900,148 Q 675,190 450,152 Q 225,114 0,156 Z" fill="url(#hdrGrad)"/>
+  <path d="M 0,0 L 900,0 L 900,148 Q 675,190 450,152 Q 225,114 0,156 Z" fill="url(#grid)"/>
+  <path d="M 0,156 Q 225,114 450,152 Q 675,190 900,148" fill="none" stroke="#4ade80" stroke-width="1.6" stroke-opacity="0.55"/>
+
+  <text x="450" y="78" text-anchor="middle" fill="#4ade80" font-family="Segoe UI, Ubuntu, Consolas, sans-serif" font-size="40" font-weight="800" letter-spacing="2" filter="url(#glow)">MOHAMED IBRAHIM H</text>
+  <text x="450" y="114" text-anchor="middle" fill="#bbf7d0" font-family="Consolas, 'Courier New', monospace" font-size="15.5" font-weight="600" letter-spacing="1">SOC Analyst  •  Threat Detection  •  Blue Team Operations</text>
+</svg>
