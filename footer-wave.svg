@@ -1,16 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 110" width="100%" height="110">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="100%" height="120">
   <defs>
     <linearGradient id="ftrGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#16a34a"/>
-      <stop offset="50%" stop-color="#0b2918"/>
-      <stop offset="100%" stop-color="#050d08"/>
+      <stop offset="0%" stop-color="#14532d"/>
+      <stop offset="50%" stop-color="#092214"/>
+      <stop offset="100%" stop-color="#040b07"/>
+    </linearGradient>
+    <linearGradient id="fwaveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16a34a" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#22c55e" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#16a34a" stop-opacity="0.35"/>
     </linearGradient>
     <pattern id="fgrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#22c55e" stroke-width="0.5" stroke-opacity="0.12"/>
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#22c55e" stroke-width="0.5" stroke-opacity="0.14"/>
     </pattern>
   </defs>
-  <path d="M 0,28 Q 225,62 450,24 Q 675,-12 900,30 L 900,110 L 0,110 Z" fill="url(#ftrGrad)"/>
-  <path d="M 0,28 Q 225,62 450,24 Q 675,-12 900,30 L 900,110 L 0,110 Z" fill="url(#fgrid)"/>
-  <path d="M 0,28 Q 225,62 450,24 Q 675,-12 900,30" fill="none" stroke="#4ade80" stroke-width="1.5" stroke-opacity="0.5"/>
-  <text x="450" y="78" text-anchor="middle" fill="#4ade80" font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" letter-spacing="3">DEFEND THE PERIMETER</text>
+
+  <path fill="url(#ftrGrad)" d="M 0,34 Q 250,70 500,30 Q 750,-8 1000,36 L 1000,120 L 0,120 Z">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite" values="
+      M 0,34 Q 250,70 500,30 Q 750,-8 1000,36 L 1000,120 L 0,120 Z;
+      M 0,24 Q 250,-6 500,34 Q 750,72 1000,26 L 1000,120 L 0,120 Z;
+      M 0,34 Q 250,70 500,30 Q 750,-8 1000,36 L 1000,120 L 0,120 Z" />
+  </path>
+
+  <path fill="url(#fgrid)" d="M 0,34 Q 250,70 500,30 Q 750,-8 1000,36 L 1000,120 L 0,120 Z">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite" values="
+      M 0,34 Q 250,70 500,30 Q 750,-8 1000,36 L 1000,120 L 0,120 Z;
+      M 0,24 Q 250,-6 500,34 Q 750,72 1000,26 L 1000,120 L 0,120 Z;
+      M 0,34 Q 250,70 500,30 Q 750,-8 1000,36 L 1000,120 L 0,120 Z" />
+  </path>
+
+  <path fill="url(#fwaveGrad)" d="M 0,22 Q 250,-4 500,30 Q 750,65 1000,22 L 1000,38 Q 750,75 500,42 Q 250,8 0,36 Z">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite" values="
+      M 0,22 Q 250,-4 500,30 Q 750,65 1000,22 L 1000,38 Q 750,75 500,42 Q 250,8 0,36 Z;
+      M 0,36 Q 250,68 500,30 Q 750,-6 1000,38 L 1000,50 Q 750,6 500,42 Q 250,78 0,48 Z;
+      M 0,22 Q 250,-4 500,30 Q 750,65 1000,22 L 1000,38 Q 750,75 500,42 Q 250,8 0,36 Z" />
+  </path>
+
+  <path fill="none" stroke="#4ade80" stroke-width="2" stroke-opacity="0.75" d="M 0,34 Q 250,70 500,30 Q 750,-8 1000,36">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite" values="
+      M 0,34 Q 250,70 500,30 Q 750,-8 1000,36;
+      M 0,24 Q 250,-6 500,34 Q 750,72 1000,26;
+      M 0,34 Q 250,70 500,30 Q 750,-8 1000,36" />
+  </path>
+
+  <text x="501" y="87" text-anchor="middle" fill="#020804" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="800" letter-spacing="4">DEFEND THE PERIMETER</text>
+  <text x="500" y="86" text-anchor="middle" fill="#4ade80" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="800" letter-spacing="4">DEFEND THE PERIMETER</text>
 </svg>
